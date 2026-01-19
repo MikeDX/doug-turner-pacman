@@ -16,7 +16,7 @@ Doug was a talented programmer whose work touched many lives:
 
 **His Classic Games (1980s):**
 - **Icicle Works** - A beloved Plus/4 game that "defined childhoods" for many who played it
-- **The Exploits of Fingers Malone** - A unique take on Pac-Man with exceptional graphics
+- **The Exploits of Fingers Malone** - A uniquely challenging platform game praised for its superb graphics
 - **Prospector Pete** - A polished Mastertronic title, playable and professionally crafted
 
 **His Remarkable Return:**
