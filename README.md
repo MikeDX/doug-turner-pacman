@@ -2,20 +2,45 @@
 
 This is a port of the classic Pacman game from OS21/OSPlus to SDL2, preserving the original game logic and mechanics through a wrapper layer.
 
-## In Memory of Doug Turner
+## In Memory of Doug Turner (1965-2022)
 
-This project was created in memory of **Doug Turner**, the original developer who created this Pacman implementation for the ST-Bristol site. 
+This project was created in memory of **Doug Turner**, who passed away in July 2022 at the age of 57.
 
-Doug was a talented programmer who wrote games for the Commodore 16/Plus4, with notable works including:
-- **Icicle Works**
-- **The Exploits of Fingers Malone**
-- **Prospector Peter**
-- **The Pit** (more recently)
+Doug was the original developer who created this Pac-Man implementation for the ST-Bristol site. He sent me this code over 10 years ago - a farewell gift he had crafted for colleagues at the Le Mans facility, who were receiving work transferred from the Bristol site. The game features a touching intermission scene where a photo of the Bristol site is shrunk down to a dot and eaten by Pac-Man - a playful but poignant goodbye.
 
-This Pacman game was meant as a final goodbye from the ST-Bristol site to colleagues in Le Mans (who received all the work transferred from the Bristol site). The game features an intermission scene where a photo of the Bristol site is shrunk down to a dot and eaten by Pacman - a touching farewell gesture.
+I never got around to porting it from OS21 at the time. When I learned of Doug's passing, I finally made it happen. This wrapper-based port preserves his original game logic unchanged, allowing his work to run on modern systems while honoring his memory.
 
-This port preserves Doug's original game logic and mechanics, allowing his work to run on modern systems while honoring his memory.
+### Doug's Legacy
 
+Doug was a talented programmer whose work touched many lives:
+
+**His Classic Games (1980s):**
+- **Icicle Works** - A beloved Plus/4 game that "defined childhoods" for many who played it
+- **The Exploits of Fingers Malone** - A unique take on Pac-Man with exceptional graphics
+- **Prospector Pete** - A polished Mastertronic title, playable and professionally crafted
+
+**His Remarkable Return:**
+After more than 30 years away from the Commodore scene, Doug returned in 2020 with **The Pit**, a new game for the Plus/4 that delighted the retro gaming community. It showcased the same polish, passion, and technical excellence that defined his earlier work.
+
+### Remembered by the Community
+
+When news of Doug's passing reached the Plus/4 World forum, the tributes poured in:
+
+> "Doug was a Legend... Icicle Works was a solid and highly polished gem that would become fondly remembered... Everything Doug did on C16/Plus4 was professional, of exceptional quality." - MIK
+
+> "He had a heart from gold, we saw it from every comment, every reaction. I was lucky to know him, even just virtually. He will be missed by all of us." - MMS
+
+> "Icicle works is the one game that defined my childhood... RIP Doug Turner and thank you for a good time!" - Hendriks
+
+Doug wasn't just a skilled programmer - he was known for his kindness, enthusiasm, and genuine love for what he did. His return to game development after three decades showed that passion never truly fades.
+
+### This Port
+
+This OS21-to-SDL2 wrapper port preserves Doug's original Pac-Man implementation, keeping the game logic, mechanics, and rendering completely intact. The original unmodified code is preserved in the `original/` subdirectory.
+
+It's a small tribute, but perhaps fitting - taking something that would otherwise be lost to obsolete technology and giving it new life, just as Doug gave new life to the Plus/4 scene with The Pit.
+
+Rest in peace, Doug. Your code lives on.
 ## Overview
 
 The game uses a wrapper-based approach that allows the original `pacman.c` game logic to run unchanged, with OS21/OSPlus API calls translated to SDL2 equivalents. This preserves the original game mechanics, audio mixing, and rendering logic.
