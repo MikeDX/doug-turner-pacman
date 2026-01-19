@@ -1,0 +1,68 @@
+NON-COMMERCIAL USE LICENSE
+
+Copyright (c) 2024
+Based on original work by Doug Turner for OS21/STB platforms
+
+STMicroelectronics Copyright Notice:
+Certain header files in the `original/` subdirectory are copyright of STMicroelectronics:
+- `gamma_stm8000.h` - Copyright (C) STMicroelectronics 2003
+- `gamma_sti5528.h` - Copyright (C) STMicroelectronics 2003
+- `pacman.c` - Copyright (C) STMicroelectronics Ltd. 2013
+
+These files are included for historical reference and compatibility purposes only.
+All rights to these STMicroelectronics files remain with STMicroelectronics.
+
+IMPORTANT - READ CAREFULLY:
+
+This software and all associated files (including but not limited to source code,
+binary data, graphics, audio samples, documentation, and any modifications or
+derivatives) are provided for EDUCATIONAL AND NON-COMMERCIAL PURPOSES ONLY.
+
+TERMS AND CONDITIONS:
+
+1. NON-COMMERCIAL USE ONLY
+   This software may NOT be used, distributed, modified, or incorporated into
+   any commercial product, service, or application without explicit written
+   permission from the copyright holders.
+
+2. EDUCATIONAL/PERSONAL USE PERMITTED
+   You may use this software for:
+   - Personal, non-commercial use
+   - Educational purposes
+   - Research and learning
+   - Non-profit projects
+
+3. INTELLECTUAL PROPERTY NOTICE
+   The Pac-Man game mechanics, character designs, audio, visual elements, and
+   related content are the intellectual property of Namco Bandai (or their
+   respective rights holders). This code is a technical implementation created
+   for internal/educational use and is NOT licensed for commercial distribution.
+
+4. NO WARRANTY
+   This software is provided "AS IS" without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, and noninfringement.
+
+5. NO LIABILITY
+   In no event shall the authors or copyright holders be liable for any claim,
+   damages, or other liability arising from the use of this software.
+
+6. ORIGINAL CODE PRESERVATION
+   The original unmodified source code is preserved in the `original/`
+   subdirectory for historical reference. Modifications made to enable SDL2
+   wrapper compatibility do not alter game logic, movement calculations, or
+   screen coordinates.
+
+7. COMMERCIAL USE REQUIREMENTS
+   Any commercial use of this code or its derivatives requires:
+   - Proper licensing from Namco Bandai and all relevant rights holders
+   - Proper licensing from STMicroelectronics for any use of their copyrighted headers/files
+   - Written permission from the copyright holders of this code
+   - Compliance with all applicable intellectual property laws
+
+BY USING THIS SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS LICENSE,
+UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS. IF YOU DO
+NOT AGREE TO THESE TERMS, DO NOT USE THIS SOFTWARE.
+
+For commercial licensing inquiries, please contact the appropriate rights holders.
+

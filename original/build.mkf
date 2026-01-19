@@ -1,0 +1,51 @@
+RUNTIME=os21
+
+OBJECTS=\
+pacman.o \
+audio.o \
+gamma_setclocks.o \
+pacman_beginning.o \
+pacman_death.o \
+pacman_eatghost.o \
+pacman_intermission.o \
+pacman_chomp.o \
+pacman_eatfruit.o \
+pacman_extrapac.o \
+pacman_siren.o \
+pacman_turn_blue.o \
+pacman_go_home.o \
+pacman_bitmaps.o \
+pacman_charset.o \
+bristol.o
+
+DEBUG ?= 0
+
+ifeq (1,$(DEBUG))
+  DBGOPTS=-DDEBUG=1
+  DBGSFX=_d
+  OPTFLAGS=-O0
+else
+  DBGOPTS=
+  DBGSFX=
+  OPTFLAGS=-O3
+endif
+
+CLEAN=pacman.out $(OBJECTS) 
+
+OSPLUSROOT ?= /group/mdt/products/osplus/osplus-3.2.5+-linux-patch-6
+
+FORMAT=PAL
+
+CCUSERFLAGS=-D$(FORMAT) $(CCEXTRAFLAGS) -I$(OSPLUSROOT)/include $(DBGOPTS) $(OPTFLAGS) -g
+
+build: bitmaps pacman.out 
+
+pacman.out: $(OBJECTS)
+	$(LDBUILD) $(OBJECTS) /vob/mcdtbri-src-os21/drivers/osplus/source/obj/st40/utils/handles.o -lm -L$(OSPLUSROOT)/lib/st40 -L$(OSPLUSROOT)/lib/st40/espresso -Wl,--start-group -lospluslib$(DBGSFX) -lusblink -lregistry -Wl,--end-group
+
+.PHONY: bitmaps
+bitmaps:
+	$(MAKE) -C bitmaps all
+
+clean::
+	$(RM) bitmaps/convert.out bitmaps/bitmaps.dat bitmaps/charset.dat

@@ -1,0 +1,1 @@
+CLEAN.build=pacman.out pacman.o audio.o gamma_setclocks.o pacman_beginning.o pacman_death.o pacman_eatghost.o pacman_intermission.o pacman_chomp.o pacman_eatfruit.o pacman_extrapac.o pacman_siren.o pacman_turn_blue.o pacman_go_home.o pacman_bitmaps.o pacman_charset.o
